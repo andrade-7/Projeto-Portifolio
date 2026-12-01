@@ -1,0 +1,193 @@
+{
+  "page": {
+    "width_mm": 210,
+    "height_mm": 297,
+    "margins_mm": {
+      "top": 14,
+      "bottom": 14,
+      "left": 14,
+      "right": 14
+    }
+  },
+  "styles": [
+    {
+      "name": "CVTitle",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 18,
+      "bold": true,
+      "color": "17324D"
+    },
+    {
+      "name": "CVSubtitle",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 10,
+      "bold": true,
+      "color": "2563EB"
+    },
+    {
+      "name": "CVHeading",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 11,
+      "bold": true,
+      "color": "17324D"
+    },
+    {
+      "name": "CVBody",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 9,
+      "bold": null,
+      "color": "1F2937"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "FRANCISCO DE ANDRADE FLORENCIO",
+      "style": "CVTitle"
+    },
+    {
+      "type": "paragraph",
+      "text": "QA JÚNIOR | TESTES MANUAIS, API E QUALIDADE DE PRODUTO",
+      "style": "CVSubtitle"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fortaleza – CE | +55 85 99226-5153 | andrade.com@live.com | linkedin.com/in/franciscodeandrade-qa | github.com/andrade-7",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "RESUMO PROFISSIONAL",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "text": "Profissional em transição para Quality Assurance, com atuação em tecnologia desde 2023 por meio de projetos próprios de software. Experiência prática em levantamento e validação de requisitos, testes funcionais, exploratórios e de regressão, análise de regras de negócio, documentação de falhas e validação de segurança e integridade de dados. Busco a primeira oportunidade formal como QA Júnior ou Software Tester.",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "COMPETÊNCIAS",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "text": "Testes manuais: funcionais, exploratórios, regressão, smoke e cenários positivos/negativos | Casos de teste e critérios de aceite | Registro e priorização de defeitos | Testes de API com Postman (fundamentos) | SQL e validação de dados (fundamentos) | Git e GitHub | Jira (básico) | Cypress e Playwright (em aprendizado) | HTML, CSS, JavaScript e Python para apoio a testes",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "EXPERIÊNCIA EM PROJETOS",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Projetos próprios de software — Produto e Qualidade | 2023 – atual",
+          "bold": true
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Levantamento e validação de requisitos, fluxos, perfis de acesso e regras de negócio em aplicações web.",
+        "Execução de testes funcionais, exploratórios e de regressão; documentação de inconsistências e riscos para correção.",
+        "Validação de autenticação, autorização por perfil, isolamento de dados, upload de imagens, backup e restauração.",
+        "Conferência de migrações e cálculos financeiros com comparação entre fontes e banco de dados, sem inventar dados ausentes.",
+        "Coordenação de produto e revisão humana em fluxos com OCR e desenvolvimento assistido por IA/agentes.",
+        "Uso de Git/GitHub e acompanhamento de testes automatizados como gates de entrega."
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "PROJETOS EM DESTAQUE",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Sistema operacional multiagência (projeto privado)",
+          "bold": true
+        },
+        {
+          "text": " — QA de fluxos financeiros, controle de acesso, migração, anexos protegidos e recuperação. Atuação em requisitos, QA e revisão de um gate com 77 testes automatizados; 4.093 lançamentos reconciliados sem divergências."
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Laboratório público de Cypress",
+          "bold": true
+        },
+        {
+          "text": " — exercícios de automação end-to-end em aprendizado. github.com/andrade-7/primeiros-passos-cypress"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Portfólio de QA",
+          "bold": true
+        },
+        {
+          "text": " — estratégia de testes, casos de teste e modelo de relatório de defeito. andrade-7.github.io/Projeto-Portifolio/"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "FORMAÇÃO",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Análise e Desenvolvimento de Sistemas — Estácio de Sá",
+          "bold": true
+        },
+        {
+          "text": " | Em andamento"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "Formação complementar: Programação Full Stack (Infinity School, 182 h); React JS (24 h); Node.js (24 h); HTML5 e CSS3 (Curso em Vídeo, 80 h).",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "IDIOMA",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "text": "Português: nativo",
+      "style": "CVBody"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andrade-7.github.io/Projeto-Portifolio/sitemap.xml

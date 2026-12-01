@@ -1,0 +1,193 @@
+{
+  "page": {
+    "width_mm": 210,
+    "height_mm": 297,
+    "margins_mm": {
+      "top": 14,
+      "bottom": 14,
+      "left": 14,
+      "right": 14
+    }
+  },
+  "styles": [
+    {
+      "name": "CVTitle",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 18,
+      "bold": true,
+      "color": "17324D"
+    },
+    {
+      "name": "CVSubtitle",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 10,
+      "bold": true,
+      "color": "2563EB"
+    },
+    {
+      "name": "CVHeading",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 11,
+      "bold": true,
+      "color": "17324D"
+    },
+    {
+      "name": "CVBody",
+      "base": "Normal",
+      "font": "Arial",
+      "size_pt": 9,
+      "bold": null,
+      "color": "1F2937"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "FRANCISCO DE ANDRADE FLORENCIO",
+      "style": "CVTitle"
+    },
+    {
+      "type": "paragraph",
+      "text": "JUNIOR QA | MANUAL TESTING, API AND PRODUCT QUALITY",
+      "style": "CVSubtitle"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fortaleza, Brazil | +55 85 99226-5153 | andrade.com@live.com | linkedin.com/in/franciscodeandrade-qa | github.com/andrade-7",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "PROFESSIONAL SUMMARY",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "text": "Entry-level Quality Assurance professional working with technology through independent software projects since 2023. Hands-on experience validating requirements, business rules and user flows; performing functional, exploratory and regression testing; documenting defects; and checking security and data integrity. Seeking a first formal opportunity as a Junior QA Analyst or Software Tester.",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "SKILLS",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "text": "Manual testing: functional, exploratory, regression, smoke and positive/negative scenarios | Test cases and acceptance criteria | Defect reporting and prioritization | API testing with Postman (fundamentals) | SQL and data validation (fundamentals) | Git and GitHub | Jira (basic) | Cypress and Playwright (currently learning) | HTML, CSS, JavaScript and Python for test support",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "PROJECT EXPERIENCE",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Independent software projects — Product and Quality | 2023 – present",
+          "bold": true
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Elicited and validated requirements, workflows, access roles and business rules for web applications.",
+        "Performed functional, exploratory and regression testing; documented inconsistencies and risks for correction.",
+        "Validated authentication, role-based authorization, data isolation, image uploads, backup and restore flows.",
+        "Reconciled migrations and financial calculations between source documents and databases without inventing missing data.",
+        "Coordinated product decisions and human review in OCR workflows and AI-assisted development environments.",
+        "Used Git/GitHub and reviewed automated test results as delivery gates."
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "SELECTED PROJECTS",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Multi-agency operations system (private project)",
+          "bold": true
+        },
+        {
+          "text": " — QA across financial workflows, access control, migration, protected attachments and recovery. Role covered requirements, QA and review of a gate with 77 automated tests; 4,093 records reconciled with no discrepancies."
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Public Cypress learning lab",
+          "bold": true
+        },
+        {
+          "text": " — introductory end-to-end automation exercises. github.com/andrade-7/primeiros-passos-cypress"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "QA portfolio",
+          "bold": true
+        },
+        {
+          "text": " — test strategy, test cases and defect report template. andrade-7.github.io/Projeto-Portifolio/"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "EDUCATION",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Systems Analysis and Development — Estácio de Sá",
+          "bold": true
+        },
+        {
+          "text": " | In progress"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "Additional training: Full Stack Programming (Infinity School, 182 hours); React JS (24 hours); Node.js (24 hours); HTML5 and CSS3 (Curso em Vídeo, 80 hours).",
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "text": "LANGUAGE",
+      "level": 1,
+      "style": "CVHeading"
+    },
+    {
+      "type": "paragraph",
+      "text": "Portuguese: native",
+      "style": "CVBody"
+    }
+  ]
+}
