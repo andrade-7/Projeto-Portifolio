@@ -119,11 +119,24 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Sistema operacional multiagência (projeto privado)",
+          "text": "NEKTA Investigação Digital",
           "bold": true
         },
         {
-          "text": " — QA de fluxos financeiros, controle de acesso, migração, anexos protegidos e recuperação. Atuação em requisitos, QA e revisão de um gate com 77 testes automatizados; 4.093 lançamentos reconciliados sem divergências."
+          "text": " — QA da jornada comercial, regras de escopo, formulários, relatórios e proteção de dados em serviço de investigação patrimonial e vínculos. nektainvestigacaodigital.com"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "NEKTA Gov",
+          "bold": true
+        },
+        {
+          "text": " — QA de busca e organização de editais, sugestões por CNPJ, filtros, links oficiais, quadro de acompanhamento e regras de negócio. nektagov.com.br"
         }
       ],
       "style": "CVBody"

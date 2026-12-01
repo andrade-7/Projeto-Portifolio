@@ -119,11 +119,24 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Multi-agency operations system (private project)",
+          "text": "NEKTA Digital Investigation",
           "bold": true
         },
         {
-          "text": " — QA across financial workflows, access control, migration, protected attachments and recovery. Role covered requirements, QA and review of a gate with 77 automated tests; 4,093 records reconciled with no discrepancies."
+          "text": " — QA of the commercial journey, scope rules, forms, reports and data protection for an asset-investigation and relationship-report service. nektainvestigacaodigital.com"
+        }
+      ],
+      "style": "CVBody"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "NEKTA Gov",
+          "bold": true
+        },
+        {
+          "text": " — QA of tender search and organization, company-ID suggestions, filters, official links, tracking board and business rules. nektagov.com.br"
         }
       ],
       "style": "CVBody"
